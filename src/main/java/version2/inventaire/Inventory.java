@@ -1,10 +1,14 @@
 package version2.inventaire;
+import version2.fabriques.InstrumentFactory;
 import version2.instruments.Instrument;
 import version2.instruments.InstrumentSpec;
 
 import java.util.Iterator;
 import java.util.LinkedList;
 import java.util.List;
+
+import static version2.fabriques.InstrumentFactory.createInstrument;
+
 public class Inventory {
     private List instruments;
 
@@ -13,7 +17,7 @@ public class Inventory {
     }
 
     public void addInstrument(String serialNumber, Double price, InstrumentSpec specs) {
-        Instrument instrument = new Instrument(serialNumber, price, specs);
+        Instrument instrument = createInstrument(serialNumber,price,specs);
         instruments.add(instrument);
     }
 

@@ -1,6 +1,6 @@
 package version2.instruments;
 
-public class Instrument {
+public abstract class Instrument {
     private String serialNumber;
     private Double price;
     private InstrumentSpec instrumentSpec ;
